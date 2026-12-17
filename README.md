@@ -1,92 +1,50 @@
-<!-- https://myhits.vercel.app -->
+<!-- 1. Banner | After changing the label, run node assets/banner.mjs -->
+[portfolio]: https://jaebinary.com "Open JBK's portfolio"
 
-<p align="right">
-  <a href="https://github.com/JaeBinary">
-    <img src="https://myhits.vercel.app/api/hit/https%3A%2F%2Fgithub.com%2FJaeBinary?color=blue&label=Profile%20views&size=small" alt="Profile views"/></a>
-</p>
+[![JaeBinary Protfolio ↗](./assets/banner.svg)][portfolio]
 
----
+<!-- 2. Greeting -->
+# [ Welcome back to JBK's GitHub ]
 
-<h1 align="center">[ Welcome back to <i>JBK's GitHub</i> ]</h1>
-<h3 align="center">斷機之戒: <i>Giving up halfway renders the effort useless</i></h3>
+<!-- 3. Intro | Edit your role and the link text. -->
+Giving up halfway renders the effort useless.
 
----
+<!-- 4. Skills -->
+## Skills
 
-<!-- https://simpleicons.org -->
-<!-- https://img.shields.io/badge/[이름]-[배경색]?style=for-the-badge&logo=[슬러그]&logoColor=[글씨색] -->
+<!-- To add a skill, copy an <a>…</a> block and update its URL, name and icon path. -->
+<p>
+  <!-- Hardware and PCB design -->
+    <a href="https://www.cadence.com/en_US/home/tools/pcb-design-and-analysis/orcad.html" title="OrCAD">
+    <img src="./assets/skills/orcad.svg" width="50" height="50" alt="OrCAD CIS">
+  </a>&ensp;
 
-### 💡 **About Me**
+  <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html" title="STM32">
+    <img src="./assets/skills/stm32.svg" width="50" height="50" alt="STM32">
+  </a>&ensp;
 
-<p align="center">
-  <a href="https://jaebinary.notion.site/About-Me-1fa324f186fe80c3a980fffc60bc2c8d">
-    <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"/></a>
-  <a href="https://jaebinary.github.io/about">
-    <img src="https://img.shields.io/badge/GitHubPages-222222?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://velog.io/@jaebinary/about">
-    <img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white"/></a>
-  <a href="https://jaebinary.tistory.com">
-    <img src="https://img.shields.io/badge/Tistory-FF5A4A?style=for-the-badge&logo=tistory&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/jaebinary">
-    <img src="https://img.shields.io/badge/LinkedIn-0C64C5?style=for-the-badge&logo=inspire&logoColor=white"/></a>
-</p>
+  <a href="https://docs.espressif.com/projects/esp-idf/en/stable/esp32/" title="ESP32">
+    <img src="./assets/skills/esp32.svg" width="50" height="50" alt="ESP32">
+  </a>&ensp;
 
----
+  <a href="https://www.raspberrypi.com/documentation/" title="Raspberry Pi">
+    <img src="./assets/skills/raspberrypi.svg" width="50" height="50" alt="Raspberry Pi">
+  </a>&ensp;
 
-### 🛠 **Tech Stack**
+  <!-- Networking and software -->
+  <a href="https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/" title="Cloudflare Tunnel">
+    <img src="./assets/skills/cloudflare-tunnel.svg" width="50" height="50" alt="Cloudflare Tunnel">
+  </a>&ensp;
 
-<p align="center">
-  <a href="https://docs.python.org/3.13/tutorial/index.html">
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/></a>
-  <a href="https://selenium-python.readthedocs.io/installation.html">
-    <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/></a>
-  <a href="https://developers.google.com/workspace/sheets/api/reference/rest?hl=ko">
-    <img src="https://img.shields.io/badge/Google_Sheets_API-34A853?style=for-the-badge&logo=googlesheets&logoColor=white"/></a>
-  <a href="https://developers.notion.com/reference/intro">
-    <img src="https://img.shields.io/badge/Notion_API-000000?style=for-the-badge&logo=notion&logoColor=white"/></a>
+  <a href="https://en.cppreference.com/c" title="C">
+    <img src="./assets/skills/c.svg" width="50" height="50" alt="C">
+  </a>&ensp;
 
-  <br>
+  <a href="https://docs.python.org/3/" title="Python">
+    <img src="./assets/skills/python.svg" width="50" height="50" alt="Python">
+  </a>&ensp;
 
-  <a href="https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax">
-    <img src="https://img.shields.io/badge/Google_BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white"/></a>
-  <a href="https://pandas.pydata.org/docs/index.html">
-    <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/></a>
-  <a href="https://docs.plotly.com">
-    <img src="https://img.shields.io/badge/Plotly-7A76FF?style=for-the-badge&logo=plotly&logoColor=white"/></a>
-  <a href="https://docs.opencv.org/4.x/d6/d00/tutorial_py_root.html">
-    <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/></a>
-
-  <br>
-
-  <a href="https://devdocs.io/c">
-    <img src="https://img.shields.io/badge/ANSI C-00599C?style=for-the-badge&logo=c&logoColor=white"/></a>
-  <a href="https://docs.arduino.cc/language-reference">
-    <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/></a>
-  <a href="https://www.st.com/en/evaluation-tools/stm32-nucleo-boards/documentation.html">
-    <img src="https://img.shields.io/badge/STMicroelectronics-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white"/></a>
-</p>
-
----
-
-<!-- 
-### 🔥 **GitHub Stats**
--->
-<!-- https://github.com/anuraghazra/github-readme-stats/blob/master/themes/README.md -->
-<!--
-<div align="center">
-  <a href="https://github.com/JaeBinary">
-  <img src="https://github-readme-stats.vercel.app/api?username=JaeBinary&show_icons=true&theme=codeSTACKr"/></a>
-</div>
-
----
--->
-
-### 🔗 **Contact Me**
-
-<p align="center">
-  <a href="mailto:jaebin0815@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="mailto:jaebin0815@naver.com">
-    <img src="https://img.shields.io/badge/Naver-03C75A?style=for-the-badge&logo=naver&logoColor=white"/></a>
-  <a href="https://open.kakao.com/me/JaeBinary">
-    <img src="https://img.shields.io/badge/KakaoTalk-FFCD00?style=for-the-badge&logo=kakaotalk&logoColor=white"/></a>
+  <a href="https://react.dev/learn" title="React">
+    <img src="./assets/skills/react.svg" width="50" height="50" alt="React">
+  </a>
 </p>
