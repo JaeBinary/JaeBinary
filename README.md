@@ -1,12 +1,10 @@
-<!-- 1. Banner | The counter shows today / total (KST). Keep the mobile fallback animated. -->
+<!-- 1. Banner | Use the animated GIF as the mobile fallback. -->
 <p>
-  <a href="https://jaebinary.com" title="Open JBK's portfolio · Profile views (today / total, KST)">
+  <a href="https://jaebinary.com" title="Open JBK's portfolio">
     <picture>
-      <source media="(min-width: 768px)" srcset="https://jaebinary.com/api/github/banner.svg">
-      <img src="https://jaebinary.com/api/github/banner.gif" width="100%" alt="JaeBinary Protfolio ↗">
+      <source media="(min-width: 768px)" srcset="./assets/banner.svg">
+      <img src="./assets/banner-mobile.gif" width="100%" alt="JaeBinary Protfolio ↗">
     </picture>
-    <!-- Uncached profile-view count via GitHub's image proxy. Only daily totals are stored. -->
-    <img src="https://jaebinary.com/api/github/view.png" width="1" height="1" align="right" alt="">
   </a>
 </p>
 
@@ -17,7 +15,7 @@
 Giving up halfway renders the effort useless.
 
 <!-- 4. Skills -->
-## Skills
+## Skills <a href="https://jaebinary.com/api/github/views.svg" title="Profile views · Today (KST) / Total"><img align="right" src="https://jaebinary.com/api/github/live.svg" height="26" alt="Profile views"></a>
 
 <!-- Move the icon lines to reorder skills. Keep the spacing outside the links. -->
 [<img src="./assets/skills/orcad.svg" width="50" height="50" alt="OrCAD CIS">][orcad] &ensp;
