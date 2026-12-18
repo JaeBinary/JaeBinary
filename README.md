@@ -7,7 +7,7 @@
   <a href="https://jaebinary.com" title="Open JBK's portfolio">
     <picture>
       <source media="(min-width: 768px)" srcset="./assets/banner.svg">
-      <img src="./assets/banner-mobile.gif" width="100%" alt="JaeBinary Protfolio ↗">
+      <img src="./assets/banner-mobile.gif" width="100%" alt="JaeBinary Portfolio ↗">
     </picture>
   </a>
 </p>
