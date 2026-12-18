@@ -1,9 +1,9 @@
-<!-- 1. Banner | Edit the label in alt, then run node assets/banner.mjs locally. -->
+<!-- 1. Banner | The counter shows today / total (KST). Keep the mobile fallback animated. -->
 <p>
-  <a href="https://jaebinary.com" title="Open JBK's portfolio">
+  <a href="https://jaebinary.com" title="Open JBK's portfolio · Profile views (today / total, KST)">
     <picture>
-      <source media="(min-width: 768px)" srcset="./assets/banner.svg">
-      <img src="./assets/banner-mobile.gif" width="100%" alt="JaeBinary Protfolio ↗">
+      <source media="(min-width: 768px)" srcset="https://jaebinary.com/api/github/banner.svg">
+      <img src="https://jaebinary.com/api/github/banner.gif" width="100%" alt="JaeBinary Protfolio ↗">
     </picture>
   </a>
 </p>
@@ -38,10 +38,3 @@ Giving up halfway renders the effort useless.
 [c]: https://en.cppreference.com/c "C"
 [python]: https://docs.python.org/3/ "Python"
 [react]: https://react.dev/learn "React"
-
-<!-- 5. GitHub profile views | The daily count resets at midnight in Seoul. -->
-<p align="right">
-  <a href="https://jaebinary.com/api/github/views.svg" title="View the latest counts (KST)">
-    <img src="https://jaebinary.com/api/github/views.svg" alt="GitHub profile views today and all time">
-  </a>
-</p>
