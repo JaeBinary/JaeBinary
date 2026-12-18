@@ -1,3 +1,7 @@
+<div align="right">
+  <a href="https://jaebinary.com/api/github/views.svg" title="Profile views · Today (KST) / Total"><img src="https://jaebinary.com/api/github/live.svg" height="26" alt="Profile views"></a>
+</div>
+
 <!-- 1. Banner | Use the animated GIF as the mobile fallback. -->
 <p>
   <a href="https://jaebinary.com" title="Open JBK's portfolio">
@@ -15,7 +19,7 @@
 Giving up halfway renders the effort useless.
 
 <!-- 4. Skills -->
-## Skills <a href="https://jaebinary.com/api/github/views.svg" title="Profile views · Today (KST) / Total"><img align="right" src="https://jaebinary.com/api/github/live.svg" height="26" alt="Profile views"></a>
+## Skills
 
 <!-- Move the icon lines to reorder skills. Keep the spacing outside the links. -->
 [<img src="./assets/skills/orcad.svg" width="50" height="50" alt="OrCAD CIS">][orcad] &ensp;
