@@ -17,39 +17,24 @@ Giving up halfway renders the effort useless.
 <!-- 4. Skills -->
 ## Skills
 
-<!-- To add a skill, copy an <a>…</a> block and update its URL, name and icon path. -->
-<p>
-  <!-- Hardware and PCB design -->
-    <a href="https://www.cadence.com/en_US/home/tools/pcb-design-and-analysis/orcad.html" title="OrCAD">
-    <img src="./assets/skills/orcad.svg" width="50" height="50" alt="OrCAD CIS">
-  </a>&ensp;
+<!-- Move the icon lines to reorder skills. Keep the spacing outside the links. -->
+[<img src="./assets/skills/orcad.svg" width="50" height="50" alt="OrCAD CIS">][orcad] &ensp;
+[<img src="./assets/skills/stm32.svg" width="50" height="50" alt="STM32">][stm32] &ensp;
+[<img src="./assets/skills/esp32.svg" width="50" height="50" alt="ESP32">][esp32] &ensp;
+[<img src="./assets/skills/raspberrypi.svg" width="50" height="50" alt="Raspberry Pi">][raspberrypi] &ensp;
+[<img src="./assets/skills/cloudflare-tunnel.svg" width="50" height="50" alt="Cloudflare Tunnel">][cloudflare-tunnel] &ensp;
+[<img src="./assets/skills/c.svg" width="50" height="50" alt="C">][c] &ensp;
+[<img src="./assets/skills/python.svg" width="50" height="50" alt="Python">][python] &ensp;
+[<img src="./assets/skills/react.svg" width="50" height="50" alt="React">][react]
 
-  <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html" title="STM32">
-    <img src="./assets/skills/stm32.svg" width="50" height="50" alt="STM32">
-  </a>&ensp;
+<!-- Hardware and PCB design -->
+[orcad]: https://www.cadence.com/en_US/home/tools/pcb-design-and-analysis/orcad.html "OrCAD"
+[stm32]: https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html "STM32"
+[esp32]: https://docs.espressif.com/projects/esp-idf/en/stable/esp32/ "ESP32"
+[raspberrypi]: https://www.raspberrypi.com/documentation/ "Raspberry Pi"
 
-  <a href="https://docs.espressif.com/projects/esp-idf/en/stable/esp32/" title="ESP32">
-    <img src="./assets/skills/esp32.svg" width="50" height="50" alt="ESP32">
-  </a>&ensp;
-
-  <a href="https://www.raspberrypi.com/documentation/" title="Raspberry Pi">
-    <img src="./assets/skills/raspberrypi.svg" width="50" height="50" alt="Raspberry Pi">
-  </a>&ensp;
-
-  <!-- Networking and software -->
-  <a href="https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/" title="Cloudflare Tunnel">
-    <img src="./assets/skills/cloudflare-tunnel.svg" width="50" height="50" alt="Cloudflare Tunnel">
-  </a>&ensp;
-
-  <a href="https://en.cppreference.com/c" title="C">
-    <img src="./assets/skills/c.svg" width="50" height="50" alt="C">
-  </a>&ensp;
-
-  <a href="https://docs.python.org/3/" title="Python">
-    <img src="./assets/skills/python.svg" width="50" height="50" alt="Python">
-  </a>&ensp;
-
-  <a href="https://react.dev/learn" title="React">
-    <img src="./assets/skills/react.svg" width="50" height="50" alt="React">
-  </a>
-</p>
+<!-- Networking and software -->
+[cloudflare-tunnel]: https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/ "Cloudflare Tunnel"
+[c]: https://en.cppreference.com/c "C"
+[python]: https://docs.python.org/3/ "Python"
+[react]: https://react.dev/learn "React"
