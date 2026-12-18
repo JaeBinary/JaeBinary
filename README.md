@@ -3,7 +3,6 @@
   <a href="https://jaebinary.com" title="Open JBK's portfolio">
     <picture>
       <source media="(min-width: 768px)" srcset="./assets/banner.svg">
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-mobile.png">
       <img src="./assets/banner-mobile.gif" width="100%" alt="JaeBinary Protfolio ↗">
     </picture>
   </a>
