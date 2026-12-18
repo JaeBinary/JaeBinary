@@ -1,7 +1,13 @@
-<!-- 1. Banner | After changing the label, run node assets/banner.mjs -->
-[portfolio]: https://jaebinary.com "Open JBK's portfolio"
-
-[![JaeBinary Protfolio ↗](./assets/banner.svg)][portfolio]
+<!-- 1. Banner | Edit the label in alt, then run node assets/banner.mjs locally. -->
+<p>
+  <a href="https://jaebinary.com" title="Open JBK's portfolio">
+    <picture>
+      <source media="(min-width: 768px)" srcset="./assets/banner.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-mobile.png">
+      <img src="./assets/banner-mobile.gif" width="100%" alt="JaeBinary Protfolio ↗">
+    </picture>
+  </a>
+</p>
 
 <!-- 2. Greeting -->
 # [ Welcome back to JBK's GitHub ]
