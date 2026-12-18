@@ -38,3 +38,10 @@ Giving up halfway renders the effort useless.
 [c]: https://en.cppreference.com/c "C"
 [python]: https://docs.python.org/3/ "Python"
 [react]: https://react.dev/learn "React"
+
+<!-- 5. GitHub profile views | The daily count resets at midnight in Seoul. -->
+<p align="right">
+  <a href="https://jaebinary.com/api/github/views.svg" title="View the latest counts (KST)">
+    <img src="https://jaebinary.com/api/github/views.svg" alt="GitHub profile views today and all time">
+  </a>
+</p>
