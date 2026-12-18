@@ -5,6 +5,8 @@
       <source media="(min-width: 768px)" srcset="https://jaebinary.com/api/github/banner.svg">
       <img src="https://jaebinary.com/api/github/banner.gif" width="100%" alt="JaeBinary Protfolio ↗">
     </picture>
+    <!-- Uncached profile-view count via GitHub's image proxy. Only daily totals are stored. -->
+    <img src="https://jaebinary.com/api/github/view.png" width="1" height="1" align="right" alt="">
   </a>
 </p>
 
